@@ -152,7 +152,7 @@ The actor and the critic have separate weights and separate Adam optimisers.
 ### Training loop ([`scripts/train.py`](scripts/train.py))
 
 <p align="center">
-  <img src="assets/training_loop.svg" alt="PPO training loop: collect 2048 steps of experience, then update the actor and critic" width="900">
+  <img src="assets/training_loop.png" alt="PPO training loop: collect 2048 steps of experience, then update the actor and critic" width="900">
 </p>
 
 ### Core equations
