@@ -251,8 +251,8 @@ Trained actor weights are included in [`checkpoints/`](checkpoints):
 ## Installation
 
 ```bash
-git clone https://github.com/lokesh-singh2/RL_2d_PILOT.git
-cd RL_2d_PILOT
+git clone https://github.com/ayushinde22o7/rl_2d_pilot.git
+cd rl_2d_pilot
 
 python -m venv .venv
 # Windows: .venv\Scripts\activate    |    Linux/macOS: source .venv/bin/activate
